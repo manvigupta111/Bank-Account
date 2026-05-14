@@ -1,12 +1,44 @@
-# React + Vite
+# useReducer Bank Account App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple banking application built with React using the `useReducer` hook for state management.
 
-Currently, two official plugins are available:
+This project demonstrates how to manage complex state logic in React by handling banking operations like deposits, withdrawals, loans, and account management.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Open a bank account
+- Deposit money
+- Withdraw money
+- Request a loan
+- Pay back a loan
+- Close account
+- State management using `useReducer`
+- Prevent invalid banking operations
+
+---
+
+## Technologies Used
+
+- React
+- JavaScript (ES6+)
+- CSS
+- React Hooks (`useReducer`)
+
+---
+
+## Project Structure
+
+```bash
+src/
+│
+├── App.js
+├── App.css
+└── main.js
+```
+
+---
+
+
+<img width="618" height="646" alt="Screenshot 2026-05-14 at 3 28 13 PM" src="https://github.com/user-attachments/assets/71ba44c8-f153-46d3-9d5c-724ad6c79c49" />
